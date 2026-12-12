@@ -1,6 +1,4 @@
-# @c3-oss/pip-check-update
-
-## Description
+# `@c3-oss/pip-check-update`
 
 > Check and update Python dependencies in `pyproject.toml` files.
 

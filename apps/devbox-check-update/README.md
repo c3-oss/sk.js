@@ -1,6 +1,4 @@
-# @c3-oss/devbox-check-update
-
-## Description
+# `@c3-oss/devbox-check-update`
 
 > Check and update Devbox packages in `devbox.json` files.
 

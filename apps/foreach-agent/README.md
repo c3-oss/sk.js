@@ -1,4 +1,4 @@
-# foreach-agent
+# `foreach-agent`
 
 Run Liquid templates in batch across AI coding agent CLIs (`claude`, `cursor-agent`, `gemini`, `codex`), with:
 
