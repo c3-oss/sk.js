@@ -1,6 +1,4 @@
-# @c3-oss/fim
-
-## Description
+# `@c3-oss/fim`
 
 > fim - Figlet IMproved, display large banners of text with customizations
 

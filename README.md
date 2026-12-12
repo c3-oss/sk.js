@@ -1,12 +1,18 @@
-# c3-oss/sk.js - Small npm tools for sharp TypeScript work.
+[![Release][release-shield]][release-url]
+
+# `sk.js`
+
+> small command-line tools, libraries and shared configs for TypeScript
 
 sk.js is C3's public TypeScript toolkit: a pnpm/Turbo monorepo of focused npm packages for CLIs,
 AWS workflows, terminal tooling, shared configs, logging, types, and small reusable utilities.
 
-CLIs - Libraries - Shared configs - Release-ready npm workspaces
-
 The root package is private. The installable units are the individual workspaces under `apps/*` and
 `packages/*`, published under the `@c3-oss` npm scope.
+
+[release-shield]: https://img.shields.io/github/actions/workflow/status/c3-oss/sk.js/release.yml?label=release&logo=github&style=flat-square
+[release-url]: https://github.com/c3-oss/sk.js/actions/workflows/release.yml
+
 
 ## Quick start
 
@@ -35,6 +41,7 @@ npm install -g @c3-oss/fim
 fim --help
 ```
 
+
 ## What is inside
 
 ### CLIs
@@ -62,6 +69,7 @@ fim --help
 - `@c3-oss/config-typescript` - Shareable TypeScript configuration.
 - `@c3-oss/config-vitest` - Shareable Vitest configuration.
 
+
 ## Why this repo exists
 
 C3 projects tend to need the same small pieces of tooling: package update helpers, terminal utilities,
@@ -69,6 +77,7 @@ AWS wrappers, typed logging, shared TypeScript settings, and test/build/lint con
 pieces in one workspace so they can share conventions while still shipping as independent npm packages.
 
 The goal is to keep each package narrow, scriptable, and useful on its own.
+
 
 ## Development
 
@@ -93,6 +102,7 @@ pnpm turbo run test --filter=@c3-oss/logger
 pnpm --filter @c3-oss/foreach-agent start
 ```
 
+
 ## Releases
 
 Package releases are managed with Changesets. Add a changeset for publishable package changes:
@@ -103,10 +113,12 @@ pnpm changeset
 
 Each package is versioned and published independently under `@c3-oss/*`.
 
+
 ## Package docs
 
 Detailed usage lives in the package-level READMEs. Start there for CLI options, examples, and package-specific
 API notes.
+
 
 ## License
 
@@ -118,6 +130,6 @@ you like with this project! [`^C ^V`][kopimi]
 [![License][cc-shield]][cc-url]
 
 [me]: https://github.com/upsetbit
-[cc-shield]: https://forthebadge.com/images/badges/cc-0.svg
-[cc-url]: http://creativecommons.org/publicdomain/zero/1.0
+[cc-shield]: .github/assets/cc-0.svg
+[cc-url]: https://creativecommons.org/publicdomain/zero/1.0/
 [kopimi]: https://kopimi.com
