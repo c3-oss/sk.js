@@ -16,12 +16,12 @@ $ npx fim --list
 
 ## Options
 
-| Option                  | Description
-| ----------------------  | -----------------------------------------------------
-| `-t`, `--text string`   | The text to display
-| `-f`, `--font string`   | What font to use
-| `-s`, `--style string`  | What style to use
-| `-i`, `--indent number` | Amount of spaces to indent the banner
-| `--list`                | Lists all available fonts
-| `--showcase`            | Showcase all available fonts using the received text
-| `-h`, `--help`          | Prints this usage guide
+| Option                  | Description                                          |
+| ----------------------- | ---------------------------------------------------- |
+| `-t`, `--text string`   | The text to display                                  |
+| `-f`, `--font string`   | What font to use                                     |
+| `-s`, `--style string`  | What style to use                                    |
+| `-i`, `--indent number` | Amount of spaces to indent the banner                |
+| `--list`                | Lists all available fonts                            |
+| `--showcase`            | Showcase all available fonts using the received text |
+| `-h`, `--help`          | Prints this usage guide                              |
