@@ -57,7 +57,7 @@
     "typedoc-plugin-coverage": "^4.0.3",
     "typedoc-plugin-rename-defaults": "^0.7.3",
     "typescript": "^5.9.3",
-    "vite": "7.3.7",
+    "vite": "7.3.8",
     "vitest": "^5.1.2"
   },
   "optionalDependencies": {
@@ -103,7 +103,7 @@
       "qs": "6.17.1",
       "rollup": "4.62.4",
       "tmp": "0.2.6",
-      "vite": "7.3.7",
+      "vite": "7.3.8",
       "ws@8": "8.23.2",
       "qs@<6.16.0": "6.17.1",
       "shell-quote@<1.11.0": "1.12.0",
