@@ -46,6 +46,13 @@ pnpm --filter @c3-oss/foreach-agent start
 - Coverage command: `pnpm turbo run test:coverage` or `just test-all-coverage`.
 - Coverage reports are written to each package/app `coverage/` directory.
 
+## Issues, pull requests and the board
+
+Use the [`project-board`](.agents/skills/project-board/SKILL.md) skill when work
+is asked for, found, started, blocked, handed over or finished. It has the
+format of issues and pull requests, the labels and the cards on the board named
+in `.github/board`. Merge only when the owner says so explicitly.
+
 ## Commit & Pull Request Guidelines
 - Commits must follow Conventional Commits with a required scope:
   `type(scope): summary`
